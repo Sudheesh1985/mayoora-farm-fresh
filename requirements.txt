@@ -1,0 +1,3 @@
+# Future Python backend dependencies for Mayoora Farm Fresh
+# Add packages as needed (e.g., fastapi, uvicorn, pydantic)
+
