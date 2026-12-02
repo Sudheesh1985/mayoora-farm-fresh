@@ -24,7 +24,7 @@ const PRODUCT_CATEGORIES = [
   {
     title: "Fresh Chicken",
     subtitle: "Live & freshly cut farm chicken",
-    image: "/images/about/03-fresh-chicken.webp",
+    image: "/images/vision/03-fresh-chicken.webp",
     imageAlt: "Whole fresh chicken on a wooden board with greens",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Chicken")}`,
@@ -33,7 +33,7 @@ const PRODUCT_CATEGORIES = [
   {
     title: "Frozen Chicken",
     subtitle: "Drumsticks, breasts & wings",
-    image: "/images/about/04-frozen-chicken.webp",
+    image: "/images/vision/05-frozen-chicken-parts.webp",
     imageAlt: "Hygienically packed frozen chicken drumsticks",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Frozen Chicken")}`,
@@ -42,7 +42,7 @@ const PRODUCT_CATEGORIES = [
   {
     title: "Beef & Buffalo Meat",
     subtitle: "Tender fresh & frozen cuts",
-    image: "/images/about/05-beef-buffalo-meat.webp",
+    image: "/images/vision/04-beef-buffalo-meat.webp",
     imageAlt: "Freshly cubed beef and buffalo meat",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Beef")}`,
@@ -60,7 +60,7 @@ const PRODUCT_CATEGORIES = [
   {
     title: "Fresh Vegetables",
     subtitle: "Daily Kerala farm harvest",
-    image: "/images/about/06-fresh-vegetables.webp",
+    image: "/images/vision/06-fresh-vegetables.webp",
     imageAlt: "Fresh lettuce, tomatoes, yellow bell pepper, and carrots",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Vegetables")}`,
@@ -148,14 +148,14 @@ export default function AboutPage() {
 
         <div className="relative z-10 flex h-full items-center">
           <div className="mx-auto w-full max-w-7xl px-4 pb-6 sm:px-6 lg:px-8">
-            <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-5xl">
+            <h1 className="animate-hero-title font-serif text-3xl font-bold tracking-tight sm:text-5xl">
               About Us
             </h1>
-            <p className="mt-2 max-w-md text-sm leading-relaxed text-white/85 sm:mt-3 sm:max-w-xl sm:text-lg">
+            <p className="animate-hero-subtitle mt-2 max-w-md text-sm leading-relaxed text-white/85 sm:mt-3 sm:max-w-xl sm:text-lg">
               Quality, hygiene, and reliable farm-fresh service for households
               and kitchens across Kerala.
             </p>
-            <div className="mt-3 h-1 w-10 rounded-full bg-[#76B82A] sm:mt-4" />
+            <div className="animate-hero-actions mt-3 h-1 w-10 rounded-full bg-[#76B82A] sm:mt-4" />
           </div>
         </div>
       </section>
@@ -172,11 +172,11 @@ export default function AboutPage() {
               />
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-[#E2E4D9] bg-white shadow-lg">
                 <Image
-                  src="/images/about/02-about-farm-fresh.webp"
-                  alt="Healthy farm hen on green grass beside a wooden crate of fresh vegetables"
+                  src="/images/home/hero-spread-hd.webp"
+                  alt="Fresh chicken, frozen drumsticks, tuna steaks, beef, buffalo meat, and farm-fresh vegetables"
                   fill
                   unoptimized
-                  className="object-cover object-center"
+                  className="object-cover object-right scale-[1.42] origin-[96%_92%]"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent p-5">
                   <span className="inline-flex items-center gap-2 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#1B431E] shadow-sm backdrop-blur-sm">

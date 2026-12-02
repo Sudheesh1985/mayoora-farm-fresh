@@ -41,17 +41,17 @@ export default function ProductsPage() {
 
         <div className="relative z-10 w-full">
           <div className="mx-auto w-full max-w-7xl px-4 pb-10 sm:px-6 lg:px-8">
-            <span className="inline-block rounded-full border border-white/25 bg-white/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-[#F2A541] backdrop-blur-sm">
+            <span className="animate-hero-title inline-block rounded-full border border-white/25 bg-white/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.2em] text-[#F2A541] backdrop-blur-sm">
               Fresh &bull; Frozen &bull; Farm-Direct
             </span>
-            <h1 className="mt-3 font-serif text-4xl font-bold tracking-tight sm:text-5xl">
+            <h1 className="animate-hero-title mt-3 font-serif text-4xl font-bold tracking-tight sm:text-5xl">
               Our Products
             </h1>
-            <p className="mt-2.5 max-w-md text-sm leading-relaxed text-white/90 sm:max-w-lg sm:text-base">
+            <p className="animate-hero-subtitle mt-2.5 max-w-md text-sm leading-relaxed text-white/90 sm:max-w-lg sm:text-base">
               Farm-fresh chicken, blast-frozen cuts, quality beef &amp; buffalo
               meat, coastal tuna, and daily Kerala vegetables.
             </p>
-            <div className="mt-5">
+            <div className="animate-hero-actions mt-5">
               <WhatsAppButton
                 label="Enquire on WhatsApp"
                 variant="accent"

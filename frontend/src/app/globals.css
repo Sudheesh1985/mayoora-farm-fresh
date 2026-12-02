@@ -60,3 +60,34 @@ body {
   transform-origin: left center;
   animation: slideProgress 4.5s linear forwards;
 }
+
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-hero-title {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-subtitle {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.animate-hero-actions {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.26s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-title,
+  .animate-hero-subtitle,
+  .animate-hero-actions {
+    animation: none;
+  }
+}

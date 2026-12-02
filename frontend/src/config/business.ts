@@ -9,19 +9,21 @@ export interface StoreLocation {
 
 export const BUSINESS_CONFIG = {
   name: "Mayoora Farm Fresh",
+  legalName: "Mayura Foods & Farm Products",
+  gstin: "32ACHFM8473C1Z9",
   tagline: "Freshness You Can Trust.",
   shortDescription:
     "Kerala's trusted poultry farm and fresh/frozen meat supplier delivering hygienic, farm-fresh chicken, beef, buffalo meat, and selected vegetables to households, restaurants, and hotels.",
   // Centralized WhatsApp number in international format without '+' or spaces
-  whatsappNumber: "919745612345",
-  phoneDisplay: "+91 97456 12345",
-  phoneHref: "tel:+919745612345",
-  email: "info@mayoorafarmfresh.in",
+  whatsappNumber: "918075725075",
+  phoneDisplay: "+91-8075725075",
+  phoneHref: "tel:+918075725075",
+  email: "mayurafoodsoffical@gmail.com",
   address: {
-    line1: "Near Swaraj Round, MG Road",
-    line2: "Thrissur - 680001",
+    line1: "11/13/A, Kathikudam, Near Koratti South Branch Post Office",
+    line2: "Kizhakkummuri, Thrissur - 680308",
     stateCountry: "Kerala, India",
-    full: "Near Swaraj Round, MG Road, Thrissur - 680001, Kerala, India",
+    full: "11/13/A, Kathikudam, Near Koratti South Branch Post Office, Kizhakkummuri, Thrissur - 680308, Kerala, India",
   },
   hours: "Monday – Sunday: 6:00 AM – 9:00 PM",
   serviceArea:
@@ -31,13 +33,14 @@ export const BUSINESS_CONFIG = {
 
 export const STORE_LOCATIONS: StoreLocation[] = [
   {
-    id: "thrissur",
-    name: "Thrissur (Main Store)",
-    address: "Near Swaraj Round, MG Road, Thrissur - 680001, Kerala",
-    phoneDisplay: "+91 98470 11122",
-    phoneHref: "tel:+919847011122",
+    id: "kathikudam",
+    name: "Kathikudam, Koratti (Registered Office)",
+    address:
+      "11/13/A, Kathikudam, Near Koratti South Branch Post Office, Kizhakkummuri, Thrissur - 680308, Kerala",
+    phoneDisplay: "+91-8075725075",
+    phoneHref: "tel:+918075725075",
     directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Swaraj+Round+MG+Road+Thrissur+Kerala+680001",
+      "https://www.google.com/maps/search/?api=1&query=Kathikudam+Koratti+South+Kizhakkummuri+Thrissur+Kerala+680308",
   },
   {
     id: "irinjalakuda",

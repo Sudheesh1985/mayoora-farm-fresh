@@ -151,9 +151,11 @@ export function Footer() {
         {/* Bottom Copyright Bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-8 text-xs text-white/70 sm:flex-row">
           <p>
-            &copy; {currentYear} {BUSINESS_CONFIG.name}. All rights reserved.
+            &copy; {currentYear} {BUSINESS_CONFIG.legalName}. All rights reserved.
           </p>
-          <p>{BUSINESS_CONFIG.serviceArea}</p>
+          <p>
+            GSTIN: <span className="font-semibold text-white/90">{BUSINESS_CONFIG.gstin}</span> &bull; {BUSINESS_CONFIG.serviceArea}
+          </p>
         </div>
       </div>
     </footer>

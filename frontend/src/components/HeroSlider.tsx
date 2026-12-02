@@ -140,13 +140,13 @@ export function HeroSlider() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 md:py-16 lg:px-8">
         <div
           key={currentSlide.id}
-          className="max-w-xl transition-all duration-500 animate-in fade-in"
+          className="max-w-xl"
         >
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#4C8B50]">
+          <p className="animate-hero-title text-xs font-bold uppercase tracking-[0.2em] text-[#4C8B50]">
             {currentSlide.eyebrow}
           </p>
 
-          <h1 className="mt-3 font-serif text-4xl font-bold leading-[1.15] tracking-tight text-[#174D32] sm:text-5xl">
+          <h1 className="animate-hero-title mt-3 font-serif text-4xl font-bold leading-[1.15] tracking-tight text-[#174D32] sm:text-5xl">
             {currentSlide.titleLine1}
             <br />
             <span className="relative inline-block">
@@ -168,11 +168,11 @@ export function HeroSlider() {
             </span>
           </h1>
 
-          <p className="mt-4 max-w-lg text-base leading-relaxed text-[#252525]/85">
+          <p className="animate-hero-subtitle mt-4 max-w-lg text-base leading-relaxed text-[#252525]/85">
             {currentSlide.description}
           </p>
 
-          <div className="mt-7 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+          <div className="animate-hero-actions mt-7 flex flex-col gap-3.5 sm:flex-row sm:items-center">
             <Link
               href="/products"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-[#174D32] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-[#113b26] hover:shadow-md"

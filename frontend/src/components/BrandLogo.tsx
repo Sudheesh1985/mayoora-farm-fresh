@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 interface BrandLogoProps {
@@ -15,38 +16,19 @@ export function BrandLogo({ variant = "dark", className = "" }: BrandLogoProps) 
       aria-label="Mayoora Farm Fresh - Home"
     >
       <div
-        className={`relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 transition-transform duration-300 group-hover:scale-105 ${
+        className={`relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 bg-white transition-transform duration-300 group-hover:scale-105 ${
           isLight
-            ? "border-white/40 bg-white/10"
-            : "border-[#174D32] bg-white shadow-2xs"
+            ? "border-white/70 shadow-sm"
+            : "border-[#174D32]/85 shadow-2xs"
         }`}
       >
-        {/* Rooster & leaf emblem inside circular crest */}
-        <svg
-          viewBox="0 0 40 40"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          className="h-7 w-7"
-          aria-hidden="true"
-        >
-          {/* Green leaf base */}
-          <path
-            d="M8 25C11 30 16 32 20 32C24 32 29 30 32 25C27 27 23 27 20 26C17 27 13 27 8 25Z"
-            fill="#4C8B50"
-          />
-          {/* Stylized rooster silhouette */}
-          <path
-            d="M15 25C13.5 22 14 18 16.5 16C18 14.8 19.5 15 21 15.5C22 13.5 24 12.5 25.5 13C26.5 13.4 26.8 14.5 26 15.5C27 16 28 17 27.5 18.2C26.8 19.5 25 20 24.5 21.5C24 23 23 24.5 21 25.5L15 25Z"
-            fill={isLight ? "#FFFFFF" : "#174D32"}
-          />
-          {/* Red/orange rooster comb accent */}
-          <path
-            d="M22.5 12.5C23 11 24.5 10.5 25.5 11.2C26.3 10.5 27.5 11.2 27.2 12.5"
-            stroke="#F2A541"
-            strokeWidth="2"
-            strokeLinecap="round"
-          />
-        </svg>
+        <Image
+          src="/images/brand/mayura-emblem.png"
+          alt="Mayoora Farm Fresh peacock emblem"
+          fill
+          unoptimized
+          className="object-contain p-0.5"
+        />
       </div>
 
       <div className="flex flex-col leading-none">

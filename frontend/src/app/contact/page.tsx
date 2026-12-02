@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone, ShieldCheck } from "lucide-react";
 import {
   BUSINESS_CONFIG,
   STORE_LOCATIONS,
@@ -32,14 +32,14 @@ export default function ContactPage() {
 
         <div className="absolute inset-0 z-10 flex items-center">
           <div className="mx-auto w-full max-w-7xl px-4 pb-6 sm:px-6 lg:px-8">
-            <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-5xl">
+            <h1 className="animate-hero-title font-serif text-3xl font-bold tracking-tight sm:text-5xl">
               Contact Us
             </h1>
-            <p className="mt-2 max-w-md text-sm leading-relaxed text-white/85 sm:mt-3 sm:max-w-xl sm:text-lg">
+            <p className="animate-hero-subtitle mt-2 max-w-md text-sm leading-relaxed text-white/85 sm:mt-3 sm:max-w-xl sm:text-lg">
               We&apos;re here to help you with product details, orders and store
               information.
             </p>
-            <div className="mt-3 h-1 w-10 rounded-full bg-[#7BB844] sm:mt-4" />
+            <div className="animate-hero-actions mt-3 h-1 w-10 rounded-full bg-[#7BB844] sm:mt-4" />
           </div>
         </div>
       </section>
@@ -117,6 +117,27 @@ export default function ContactPage() {
                   </div>
                 </div>
               </a>
+
+              {/* Registered Business & GSTIN */}
+              <div className="flex items-start gap-4 rounded-2xl border border-[#E2E4D9] bg-white p-4 shadow-2xs">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#DCF0D2] text-[#174D32]">
+                  <ShieldCheck className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div className="space-y-1">
+                  <div className="text-xs font-medium text-[#252525]/65">
+                    Registered Business &amp; GSTIN
+                  </div>
+                  <div className="text-sm font-bold text-[#174D32]">
+                    {BUSINESS_CONFIG.legalName}
+                  </div>
+                  <div className="text-xs font-semibold text-[#4C8B50]">
+                    GSTIN: {BUSINESS_CONFIG.gstin}
+                  </div>
+                  <p className="text-xs leading-relaxed text-[#252525]/75">
+                    {BUSINESS_CONFIG.address.full}
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 

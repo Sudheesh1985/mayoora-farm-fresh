@@ -149,14 +149,14 @@ export default function VisionPage() {
 
         <div className="relative z-10 flex h-full items-center">
           <div className="mx-auto w-full max-w-7xl px-4 pb-6 sm:px-6 lg:px-8">
-            <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-5xl">
+            <h1 className="animate-hero-title font-serif text-3xl font-bold tracking-tight sm:text-5xl">
               Our Vision
             </h1>
-            <p className="mt-2 max-w-md text-sm leading-relaxed text-white/85 sm:mt-3 sm:max-w-xl sm:text-lg">
+            <p className="animate-hero-subtitle mt-2 max-w-md text-sm leading-relaxed text-white/85 sm:mt-3 sm:max-w-xl sm:text-lg">
               Safe, hygienic, and farm-fresh food made accessible to every
               household in Kerala.
             </p>
-            <div className="mt-3 h-1 w-10 rounded-full bg-[#74B72E] sm:mt-4" />
+            <div className="animate-hero-actions mt-3 h-1 w-10 rounded-full bg-[#74B72E] sm:mt-4" />
           </div>
         </div>
       </section>

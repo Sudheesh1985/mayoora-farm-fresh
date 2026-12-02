@@ -418,11 +418,11 @@ export default function HomePage() {
         <div className="grid grid-cols-1 overflow-hidden rounded-3xl border border-[#DCE6D0] bg-white shadow-md lg:grid-cols-12">
           <div className="relative h-64 lg:col-span-4 lg:h-auto">
             <Image
-              src="/images/about/02-about-farm-fresh.webp"
-              alt="Mayoora Farm Fresh poultry farm in Kerala"
+              src="/images/home/hero-spread-hd.webp"
+              alt="Fresh chicken, frozen drumsticks, tuna steaks, beef, buffalo meat, and farm-fresh vegetables"
               fill
               unoptimized
-              className="object-cover"
+              className="object-cover object-right scale-[1.42] origin-[96%_92%]"
             />
           </div>
 
