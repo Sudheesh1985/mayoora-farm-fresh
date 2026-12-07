@@ -109,6 +109,9 @@ export function Footer() {
                   aria-hidden="true"
                 />
                 <span>
+                  <span className="block font-semibold text-white">
+                    {BUSINESS_CONFIG.legalName}
+                  </span>
                   {BUSINESS_CONFIG.address.line1}, {BUSINESS_CONFIG.address.line2}
                   , {BUSINESS_CONFIG.address.stateCountry}
                 </span>

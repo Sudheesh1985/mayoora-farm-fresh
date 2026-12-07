@@ -28,7 +28,7 @@ export default function ProductsPage() {
       <section className="relative flex min-h-[380px] w-full items-center overflow-hidden bg-[#143622] text-white sm:min-h-[440px] lg:min-h-[500px]">
         <Image
           src="/images/products/products-hero-wave.webp"
-          alt="All Mayoora Farm Fresh products including fresh chicken, frozen chicken drumsticks, tuna steaks, beef, buffalo meat, and fresh vegetables"
+          alt="All Mayura Foods & Farm Products products including fresh chicken, frozen chicken drumsticks, tuna steaks, beef, buffalo meat, and fresh vegetables"
           fill
           priority
           unoptimized

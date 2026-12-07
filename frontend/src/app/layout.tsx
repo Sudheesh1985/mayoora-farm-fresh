@@ -25,9 +25,9 @@ export const metadata: Metadata = {
     template: `%s | ${BUSINESS_CONFIG.name}`,
   },
   description:
-    "Mayoora Farm Fresh is a trusted poultry farm and fresh & frozen meat supplier in Kerala, India. Live chicken, freshly cut chicken, frozen chicken parts, beef, buffalo meat, and fresh vegetables.",
+    "Mayura Foods & Farm Products is a trusted poultry farm and fresh & frozen meat supplier in Kerala, India. Live chicken, freshly cut chicken, frozen chicken parts, beef, buffalo meat, and fresh vegetables.",
   keywords: [
-    "Mayoora Farm Fresh",
+    "Mayura Foods & Farm Products",
     "poultry farm Kerala",
     "fresh chicken Kerala",
     "frozen chicken Kerala",

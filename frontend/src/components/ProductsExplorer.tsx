@@ -119,7 +119,7 @@ export function ProductsExplorer() {
           <div className="mt-7 flex justify-center">
             <WhatsAppButton
               label="Request Bulk Quote on WhatsApp"
-              customMessage="Hi Mayoora Farm Fresh, I would like to enquire about bulk/hotel supply pricing and availability."
+              customMessage="Hi Mayura Foods & Farm Products, I would like to enquire about bulk/hotel supply pricing and availability."
               variant="accent"
               size="lg"
             />

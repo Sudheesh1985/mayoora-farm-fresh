@@ -17,7 +17,7 @@ export function ContactForm() {
   }
 
   if (submitted) {
-    const whatsappSummary = `Hi Mayoora Farm Fresh, my name is ${name} (${customerType}). Phone: ${phone}. Enquiry: ${message}`;
+    const whatsappSummary = `Hi Mayura Foods & Farm Products, my name is ${name} (${customerType}). Phone: ${phone}. Enquiry: ${message}`;
     return (
       <div className="rounded-2xl border border-[#4C8B50]/30 bg-[#4C8B50]/10 p-8 text-center">
         <CheckCircle2

@@ -34,7 +34,7 @@ export const CATEGORIES: CategoryInfo[] = [
     description:
       "Farm-raised live chicken, freshly cut curry pieces, and whole dressed chicken prepared to order.",
     image: "/images/products/cat-fresh-chicken.jpg",
-    imageAlt: "Freshly cut chicken and whole dressed chicken from Mayoora Farm Fresh",
+    imageAlt: "Freshly cut chicken and whole dressed chicken from Mayura Foods & Farm Products",
   },
   {
     id: "frozen-chicken",
@@ -99,7 +99,7 @@ export const PRODUCTS: Product[] = [
     description:
       "Traditional free-range country chickens prized for rich flavour and firm texture in authentic Kerala dishes.",
     image: "/images/products/live-chicken.jpg",
-    imageAlt: "Free-range country chickens on green pasture at Mayoora Farm Fresh",
+    imageAlt: "Free-range country chickens on green pasture at Mayura Foods & Farm Products",
     unitNote: "Subject to daily farm availability",
   },
   {

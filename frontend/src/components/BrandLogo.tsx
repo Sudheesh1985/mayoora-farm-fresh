@@ -12,53 +12,23 @@ export function BrandLogo({ variant = "dark", className = "" }: BrandLogoProps) 
   return (
     <Link
       href="/"
-      className={`inline-flex items-center gap-2.5 group focus:outline-none ${className}`}
-      aria-label="Mayoora Farm Fresh - Home"
+      className={`inline-flex items-center group focus:outline-none ${className}`}
+      aria-label="Mayura Foods & Farm Products - Home"
     >
       <div
-        className={`relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 bg-white transition-transform duration-300 group-hover:scale-105 ${
+        className={`relative shrink-0 overflow-hidden bg-white transition-transform duration-300 group-hover:scale-105 ${
           isLight
-            ? "border-white/70 shadow-sm"
-            : "border-[#174D32]/85 shadow-2xs"
+            ? "h-28 w-28 rounded-2xl p-1.5 shadow-sm"
+            : "h-16 w-16 rounded-xl sm:h-20 sm:w-20"
         }`}
       >
         <Image
-          src="/images/brand/mayura-emblem.png"
-          alt="Mayoora Farm Fresh peacock emblem"
+          src="/images/brand/mayura-logo.png"
+          alt="Mayura Foods & Farm Products"
           fill
           unoptimized
-          className="object-contain p-0.5"
+          className="object-contain"
         />
-      </div>
-
-      <div className="flex flex-col leading-none">
-        <div className="flex items-center gap-1">
-          <span
-            className={`font-serif text-xl font-bold tracking-tight ${
-              isLight ? "text-white" : "text-[#174D32]"
-            }`}
-          >
-            Mayoora
-          </span>
-          <svg
-            viewBox="0 0 16 16"
-            fill="none"
-            className="h-3.5 w-3.5 -mt-2 text-[#4C8B50]"
-            aria-hidden="true"
-          >
-            <path
-              d="M3 13C3 7.5 7 3.5 13 3C13 9 9 13 3 13Z"
-              fill="currentColor"
-            />
-          </svg>
-        </div>
-        <span
-          className={`text-xs font-semibold tracking-wide ${
-            isLight ? "text-[#F2A541]" : "text-[#4C8B50]"
-          }`}
-        >
-          Farm Fresh
-        </span>
       </div>
     </Link>
   );

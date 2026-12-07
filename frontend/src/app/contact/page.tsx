@@ -9,7 +9,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Contact ${BUSINESS_CONFIG.name} in Kerala via phone, WhatsApp, or email, or visit our stores in Thrissur, Irinjalakuda, and Chalakudy.`,
+  description: `Contact ${BUSINESS_CONFIG.name} in Kerala via phone, WhatsApp, or email, and view our upcoming branches in Annamanada, Ashtamichira, and Mala.`,
 };
 
 export default function ContactPage() {
@@ -138,13 +138,36 @@ export default function ContactPage() {
                   </p>
                 </div>
               </div>
+
+              {/* Farm Location */}
+              <a
+                href={BUSINESS_CONFIG.farmMapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-start gap-4 rounded-2xl border border-[#E2E4D9] bg-white p-4 shadow-2xs transition-colors hover:border-[#4C8B50]/50 hover:bg-white/90"
+              >
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#DCF0D2] text-[#174D32] transition-colors group-hover:bg-[#174D32] group-hover:text-white">
+                  <MapPin className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div className="space-y-1">
+                  <div className="text-xs font-medium text-[#252525]/65">
+                    Poultry Farm
+                  </div>
+                  <div className="text-sm font-bold text-[#174D32]">
+                    Poothamkutti, Kerala
+                  </div>
+                  <div className="text-xs font-semibold text-[#4C8B50] group-hover:underline">
+                    Open in Google Maps &rarr;
+                  </div>
+                </div>
+              </a>
             </div>
           </div>
 
-          {/* Right Column: Our Stores */}
+          {/* Right Column: Our Branches */}
           <div className="lg:col-span-8">
             <h2 className="font-serif text-3xl font-bold text-[#174D32]">
-              Our Stores
+              Our Branches
             </h2>
             <div className="mt-2 h-1 w-10 rounded-full bg-[#7BB844]" />
 
@@ -154,15 +177,34 @@ export default function ContactPage() {
                   key={store.id}
                   className="flex flex-col overflow-hidden rounded-2xl border border-[#E2E4D9] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
                 >
-                  <div className="relative aspect-[16/10] w-full bg-[#F1F1E8]">
-                    <Image
-                      src="/images/contact/store-front.jpg"
-                      alt={`${store.name} - Mayoora Farm Fresh retail outlet`}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      className="object-cover"
-                    />
-                  </div>
+                  {store.comingSoon ? (
+                    <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden border-b border-[#E2E4D9] bg-[#143622] px-4 text-center">
+                      <Image
+                        src="/images/vision/02-kerala-farm-landscape.webp"
+                        alt=""
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        className="scale-105 object-cover blur-[2px] brightness-75"
+                      />
+                      <div
+                        className="absolute inset-0 bg-[#102D19]/45"
+                        aria-hidden="true"
+                      />
+                      <span className="relative z-10 inline-flex items-center rounded-full border border-white/25 bg-[#174D32]/90 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-white shadow-md backdrop-blur-xs">
+                        Coming Soon
+                      </span>
+                    </div>
+                  ) : (
+                    <div className="relative aspect-[16/10] w-full bg-[#F1F1E8]">
+                      <Image
+                        src="/images/contact/store-front.jpg"
+                        alt={`${store.name} - Mayura Foods & Farm Products retail outlet`}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        className="object-cover"
+                      />
+                    </div>
+                  )}
 
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex items-start gap-2">
@@ -187,18 +229,52 @@ export default function ContactPage() {
                       <span>{store.phoneDisplay}</span>
                     </a>
 
-                    <a
-                      href={store.directionsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#D9EDB5] px-4 py-2.5 text-xs font-bold text-[#174D32] transition-colors hover:bg-[#CBE896]"
-                    >
-                      <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Get Directions</span>
-                    </a>
+                    {!store.comingSoon && store.directionsUrl && (
+                      <a
+                        href={store.directionsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#D9EDB5] px-4 py-2.5 text-xs font-bold text-[#174D32] transition-colors hover:bg-[#CBE896]"
+                      >
+                        <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Get Directions</span>
+                      </a>
+                    )}
                   </div>
                 </article>
               ))}
+            </div>
+
+            {/* Farm Location Map */}
+            <div className="mt-16 border-t border-[#E2E4D9] pt-12 sm:mt-20 sm:pt-14">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+                <div>
+                  <h2 className="font-serif text-2xl font-bold text-[#174D32]">
+                    Our Poultry Farm
+                  </h2>
+                  <div className="mt-2 h-1 w-10 rounded-full bg-[#7BB844]" />
+                </div>
+                <a
+                  href={BUSINESS_CONFIG.farmMapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#174D32] hover:text-[#4C8B50] transition-colors"
+                >
+                  <MapPin className="h-4 w-4 text-[#D94E41]" aria-hidden="true" />
+                  <span>Open in Google Maps</span>
+                </a>
+              </div>
+
+              <div className="mt-4 overflow-hidden rounded-2xl border border-[#E2E4D9] bg-white shadow-sm">
+                <iframe
+                  title="Mayura Foods & Farm Products Poultry Farm"
+                  src="https://maps.google.com/maps?q=10.268355,76.426155&z=15&output=embed"
+                  className="h-64 w-full border-0 sm:h-72"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
             </div>
           </div>
         </div>

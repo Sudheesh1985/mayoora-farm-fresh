@@ -20,7 +20,7 @@ const SLIDES: HeroSlide[] = [
   {
     id: "farm-spread",
     image: "/images/home/hero-spread-hd.webp",
-    alt: "Fresh chicken, frozen chicken drumsticks, tuna fish steaks, frozen meats, and farm-fresh vegetables from Mayoora Farm Fresh",
+    alt: "Fresh chicken, frozen chicken drumsticks, tuna fish steaks, frozen meats, and farm-fresh vegetables from Mayura Foods & Farm Products",
     eyebrow: "Farm Fresh • Hygienic • Quality Assured",
     titleLine1: "Freshness You Can Trust,",
     titleLine2: "Quality You Can Taste.",
@@ -50,7 +50,7 @@ const SLIDES: HeroSlide[] = [
   {
     id: "live-frozen-chicken",
     image: "/images/home/hero-chicken-theme-hd.webp",
-    alt: "Live farm chicken and freshly dressed & frozen chicken cuts on crushed ice from Mayoora Farm Fresh",
+    alt: "Live farm chicken and freshly dressed & frozen chicken cuts on crushed ice from Mayura Foods & Farm Products",
     eyebrow: "Live • Freshly Cut • Blast Frozen",
     titleLine1: "Live & Frozen Chicken,",
     titleLine2: "Hygienic & Farm-Fresh.",

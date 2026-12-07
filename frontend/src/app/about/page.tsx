@@ -160,7 +160,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Section 1: About Mayoora Farm Fresh (Modern Editorial 2-Column Split) */}
+      {/* Section 1: About Mayura Foods & Farm Products (Modern Editorial 2-Column Split) */}
       <section className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column: Layered Farm Photo Frame */}
@@ -196,11 +196,11 @@ export default function AboutPage() {
             </div>
 
             <h2 className="font-serif text-3xl font-bold leading-tight text-[#1B431E] sm:text-4xl">
-              About Mayoora Farm Fresh
+              About Mayura Foods & Farm Products
             </h2>
 
             <p className="text-base leading-relaxed text-[#333333]/90">
-              Mayoora Farm Fresh is a Kerala-based food brand committed to
+              Mayura Foods & Farm Products is a Kerala-based food brand committed to
               bringing fresh, safe and high-quality chicken, meat, seafood and
               vegetables to every household. We focus on quality, hygiene and
               reliable service, so you can enjoy fresh and wholesome food with

@@ -210,7 +210,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section 2: Why Choose Mayoora Farm Fresh (Contrasting White Band) */}
+      {/* Section 2: Why Choose Mayura Foods & Farm Products (Contrasting White Band) */}
       <section className="relative z-10 border-y border-[#E2E4D9] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
@@ -224,7 +224,7 @@ export default function HomePage() {
                 <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-[#E2E4D9] bg-white shadow-lg">
                   <Image
                     src="/images/products/live-chicken.jpg"
-                    alt="Healthy farm-raised chicken on green grass at Mayoora Farm Fresh"
+                    alt="Healthy farm-raised chicken on green grass at Mayura Foods & Farm Products"
                     fill
                     unoptimized
                     className="object-cover object-center"
@@ -246,7 +246,7 @@ export default function HomePage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 rounded-full bg-[#EAF3DE] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-[#1B431E]">
                 <Leaf className="h-4 w-4 text-[#65A30D]" aria-hidden="true" />
-                <span>Why Choose Mayoora Farm Fresh</span>
+                <span>Why Choose Mayura Foods & Farm Products</span>
               </div>
 
               <h2 className="font-serif text-3xl font-bold leading-tight text-[#1B431E] sm:text-4xl">
@@ -434,7 +434,7 @@ export default function HomePage() {
               Rooted in Kerala Farming
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-[#333333]/80">
-              Mayoora Farm Fresh operates a clean, well-managed poultry farm in
+              Mayura Foods & Farm Products operates a clean, well-managed poultry farm in
               Kerala, supplying households, hotels, and restaurants with fresh
               chicken, frozen cuts, beef, buffalo meat, tuna, and vegetables.
             </p>

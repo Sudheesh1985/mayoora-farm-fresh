@@ -49,7 +49,7 @@ const FAMILY_PRODUCTS = [
     title: "Fresh Chicken",
     subtitle: "Live & freshly cut farm chicken",
     image: "/images/vision/03-fresh-chicken.webp",
-    imageAlt: "Fresh farm chicken cuts from Mayoora Farm Fresh",
+    imageAlt: "Fresh farm chicken cuts from Mayura Foods & Farm Products",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Chicken")}`,
     icon: Drumstick,
@@ -234,11 +234,11 @@ export default function VisionPage() {
               />
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-[#E2E4D9] bg-white shadow-lg">
                 <Image
-                  src="/images/vision/02-kerala-farm-landscape.webp"
-                  alt="Lush green Kerala paddy fields, coconut palms, and golden sunrise"
+                  src="/images/products/products-hero-wave.webp"
+                  alt="Fresh chicken, frozen drumsticks, tuna steaks, beef, buffalo meat, and farm-fresh vegetables from Mayura Foods & Farm Products"
                   fill
                   unoptimized
-                  className="object-cover object-center"
+                  className="object-cover object-right scale-[1.55] origin-[98%_42%]"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent p-5">
                   <span className="inline-flex items-center gap-2 rounded-full bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#1B431E] shadow-sm backdrop-blur-sm">

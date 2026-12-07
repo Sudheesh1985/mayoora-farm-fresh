@@ -4,11 +4,12 @@ export interface StoreLocation {
   address: string;
   phoneDisplay: string;
   phoneHref: string;
-  directionsUrl: string;
+  directionsUrl?: string;
+  comingSoon?: boolean;
 }
 
 export const BUSINESS_CONFIG = {
-  name: "Mayoora Farm Fresh",
+  name: "Mayura Foods & Farm Products",
   legalName: "Mayura Foods & Farm Products",
   gstin: "32ACHFM8473C1Z9",
   tagline: "Freshness You Can Trust.",
@@ -28,47 +29,44 @@ export const BUSINESS_CONFIG = {
   hours: "Monday – Sunday: 6:00 AM – 9:00 PM",
   serviceArea:
     "Serving households, hotels, restaurants, and catering partners across Kerala",
+  farmMapUrl: "https://www.google.com/maps?q=10.268355,76.426155",
   siteUrl: "https://mayoorafarmfresh.in",
 } as const;
 
 export const STORE_LOCATIONS: StoreLocation[] = [
   {
-    id: "kathikudam",
-    name: "Kathikudam, Koratti (Registered Office)",
-    address:
-      "11/13/A, Kathikudam, Near Koratti South Branch Post Office, Kizhakkummuri, Thrissur - 680308, Kerala",
+    id: "annamanada",
+    name: "Annamanada Branch",
+    address: "Annamanada, Thrissur, Kerala",
     phoneDisplay: "+91-8075725075",
     phoneHref: "tel:+918075725075",
-    directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Kathikudam+Koratti+South+Kizhakkummuri+Thrissur+Kerala+680308",
+    comingSoon: true,
   },
   {
-    id: "irinjalakuda",
-    name: "Irinjalakuda Store",
-    address: "Kuttikad Avenue, Market Road, Irinjalakuda - 680121, Kerala",
-    phoneDisplay: "+91 98470 22233",
-    phoneHref: "tel:+919847022233",
-    directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Market+Road+Irinjalakuda+Kerala+680121",
+    id: "ashtamichira",
+    name: "Ashtamichira Branch",
+    address: "Ashtamichira, Thrissur, Kerala",
+    phoneDisplay: "+91-8075725075",
+    phoneHref: "tel:+918075725075",
+    comingSoon: true,
   },
   {
-    id: "chalakudy",
-    name: "Chalakudy Store",
-    address: "Municipal Building Road, Chalakudy - 680307, Kerala",
-    phoneDisplay: "+91 98470 33344",
-    phoneHref: "tel:+919847033344",
-    directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Municipal+Building+Road+Chalakudy+Kerala+680307",
+    id: "mala",
+    name: "Mala Branch",
+    address: "Mala, Thrissur, Kerala",
+    phoneDisplay: "+91-8075725075",
+    phoneHref: "tel:+918075725075",
+    comingSoon: true,
   },
 ];
 
 export function getWhatsAppUrl(message?: string): string {
   const defaultMessage =
-    "Hi Mayoora Farm Fresh, I would like to enquire about your fresh and frozen products.";
+    "Hi Mayura Foods & Farm Products, I would like to enquire about your fresh and frozen products.";
   const text = encodeURIComponent(message || defaultMessage);
   return `https://wa.me/${BUSINESS_CONFIG.whatsappNumber}?text=${text}`;
 }
 
 export function getProductWhatsAppMessage(productName: string): string {
-  return `Hi, I am interested in ${productName} from Mayoora Farm Fresh. Please share the price and availability.`;
+  return `Hi, I am interested in ${productName} from Mayura Foods & Farm Products. Please share the price and availability.`;
 }
