@@ -32,7 +32,7 @@ const HOME_CATEGORIES = [
   {
     title: "Fresh Chicken",
     description: "Live chicken and freshly cut curry pieces.",
-    image: "/images/about/03-fresh-chicken.webp",
+    image: "/images/vision/03-fresh-chicken.webp",
     imageAlt: "Freshly cleaned whole chicken and curry cuts",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Chicken")}`,
@@ -41,7 +41,7 @@ const HOME_CATEGORIES = [
   {
     title: "Frozen Chicken",
     description: "Leg pieces, breasts, and frozen wings.",
-    image: "/images/about/04-frozen-chicken.webp",
+    image: "/images/vision/05-frozen-chicken-parts.webp",
     imageAlt: "Frozen chicken drumsticks and cuts",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Frozen Chicken")}`,
@@ -50,7 +50,7 @@ const HOME_CATEGORIES = [
   {
     title: "Beef & Buffalo Meat",
     description: "Tender fresh and frozen meat cuts.",
-    image: "/images/about/05-beef-buffalo-meat.webp",
+    image: "/images/vision/04-beef-buffalo-meat.webp",
     imageAlt: "Quality beef and buffalo meat cubes",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Beef")}`,
@@ -68,7 +68,7 @@ const HOME_CATEGORIES = [
   {
     title: "Fresh Vegetables",
     description: "Farm-fresh vegetables picked daily.",
-    image: "/images/about/06-fresh-vegetables.webp",
+    image: "/images/vision/06-fresh-vegetables.webp",
     imageAlt: "Farm-fresh Kerala vegetables",
     imagePos: "object-center",
     href: `/products?category=${encodeURIComponent("Vegetables")}`,
@@ -223,11 +223,11 @@ export default function HomePage() {
                 />
                 <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-[#E2E4D9] bg-white shadow-lg">
                   <Image
-                    src="/images/products/live-chicken.jpg"
-                    alt="Healthy farm-raised chicken on green grass at Mayura Foods & Farm Products"
+                    src="/images/home/hero-spread-hd.webp"
+                    alt="Fresh chicken, frozen drumsticks, tuna steaks, beef, buffalo meat, and farm-fresh vegetables"
                     fill
                     unoptimized
-                    className="object-cover object-center"
+                    className="object-cover object-right scale-[1.42] origin-[96%_92%]"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent p-5">
                     <span className="inline-flex items-center gap-2 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-[#1B431E] shadow-sm backdrop-blur-sm">
